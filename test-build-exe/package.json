@@ -1,0 +1,22 @@
+{
+  "name": "test-build-exe",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "build": "pkg . --targets node18-win-x64 --output hosting-tool.exe",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "open": "^8.4.2",
+    "ssh2": "^1.17.0"
+  }
+}
